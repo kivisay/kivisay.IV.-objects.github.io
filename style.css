@@ -1,0 +1,15 @@
+
+
+/* Basic page style resets */
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+
+p {
+  color: hotpink;
+  font-size: 18;
+  text-decoration: underline;
+}
